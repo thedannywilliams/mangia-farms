@@ -1,3 +1,4 @@
 # security: hide non-web files (served otherwise, since publish dir = repo root)
 /CLAUDE.md  /404.html  404!
 /README.md  /404.html  404!
+/.github/*  /404.html  404!
